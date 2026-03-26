@@ -1,0 +1,342 @@
+/* Importing Google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+}
+
+.container {
+    background: #fff;
+    border-radius: 20px;
+    max-width: 430px;
+    width: 100%;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    position: relative;
+}
+
+/* ---- HEADER ---- */
+.app-header {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    padding: 14px 20px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.app-header .header-icon {
+    font-size: 1.4rem;
+    opacity: 0.9;
+}
+
+.app-header .app-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: -0.3px;
+}
+
+.app-header .app-subtitle {
+    display: none;
+}
+
+/* ---- SEARCH SECTION ---- */
+.search-section {
+    display: flex;
+    padding: 12px 16px;
+    gap: 10px;
+    align-items: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.search-section .input-wrapper {
+    height: 42px;
+    width: 100%;
+    position: relative;
+}
+
+.search-section .input-wrapper span {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    pointer-events: none;
+    transform: translateY(-50%);
+    color: #888;
+}
+
+.search-section .search-input {
+    height: 100%;
+    width: 100%;
+    outline: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0 18px 0 46px;
+    border-radius: 10px;
+    border: 2px solid #e8e0ff;
+    transition: 0.3s ease;
+    color: #333;
+}
+
+.search-section .search-input:focus {
+    border-color: #667eea;
+}
+
+.search-section .search-input::placeholder {
+    font-weight: 400;
+    color: #aaa;
+}
+
+.search-section .location-button {
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    outline: none;
+    cursor: pointer;
+    color: #667eea;
+    background: #fff;
+    border-radius: 10px;
+    border: 2px solid #e8e0ff;
+    transition: 0.3s ease;
+}
+
+.search-section .location-button:hover {
+    color: #fff;
+    background: #667eea;
+    border-color: #667eea;
+}
+
+/* ---- NO RESULTS ---- */
+.no-results {
+    width: 100%;
+    padding: 40px 20px;
+    text-align: center;
+    display: none;
+
+    /* --FLEX CENTER-- */
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+body.show-no-results .no-results {
+    display: flex;
+}
+
+body.show-no-results .weather-section {
+    display: none;
+}
+
+.no-result-icon {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+.no-results .title {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.no-results .message {
+    font-size: 0.9rem;
+    color: #888;
+    font-weight: 500;
+}
+
+/* ---- WEATHER SECTION ---- */
+.weather-section {
+    padding: 0 0 10px;
+}
+
+/* City name row */
+.city-name {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 10px 20px 0;
+    color: #667eea;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+/* Current weather */
+.current-weather {
+    display: flex;
+    align-items: center;
+    padding: 6px 0 12px;
+    flex-direction: column;
+}
+
+.current-weather .weather-icon {
+    width: 75px;
+    aspect-ratio: 1;
+}
+
+.current-weather .temperature {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #222;
+    margin: 6px 0 4px;
+    display: flex;
+}
+
+.current-weather .temperature span {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 6px 0 0 2px;
+    color: #555;
+}
+
+.current-weather .description {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #666;
+    text-transform: capitalize;
+}
+
+/* ---- OUTFIT CARD ---- */
+.outfit-card {
+    margin: 0 16px 12px;
+    background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+    border: 2px solid #e0d7ff;
+    border-radius: 14px;
+    padding: 10px 16px 12px;
+    text-align: center;
+}
+
+.outfit-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #5b21b6;
+    margin-bottom: 6px;
+}
+
+.outfit-header span {
+    font-size: 1rem;
+}
+
+.outfit-header h3 {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.outfit-emoji {
+    font-size: 1.8rem;
+    margin-bottom: 6px;
+    line-height: 1;
+}
+
+.outfit-suggestion {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #3b0764;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.outfit-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+}
+
+.outfit-tag {
+    background: white;
+    color: #667eea;
+    border: 1.5px solid #c4b5fd;
+    border-radius: 20px;
+    padding: 2px 10px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* ---- HOURLY FORECAST ---- */
+.hourly-weather {
+    padding: 8px 16px 12px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.hourly-title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.hourly-weather .weather-list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding-bottom: 8px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+}
+
+.hourly-weather:hover .weather-list {
+    scrollbar-color: #c4b5fd transparent;
+}
+
+.hourly-weather .weather-item {
+    display: flex;
+    gap: 6px;
+    font-weight: 600;
+    align-items: center;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.hourly-weather .weather-item .time {
+    font-size: 0.78rem;
+    color: #888;
+}
+
+.hourly-weather .weather-item .weather-icon {
+    width: 26px;
+    aspect-ratio: 1;
+}
+
+.hourly-weather .weather-item .temperature {
+    font-size: 0.88rem;
+    color: #333;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+        align-items: flex-start;
+    }
+    .container {
+        border-radius: 16px;
+    }
+}

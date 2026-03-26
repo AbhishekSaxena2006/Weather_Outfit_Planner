@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Outfit Planner</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Header -->
+        <div class="app-header">
+            <span class="material-symbols-rounded header-icon">checkroom</span>
+            <h1 class="app-title">Weather Outfit Planner</h1>
+            <p class="app-subtitle">Know the weather. Dress smart.</p>
+        </div>
+
+        <!-- Search section -->
+        <div class="search-section">
+            <div class="input-wrapper">
+                <span class="material-symbols-rounded">search</span>
+                <input type="search" placeholder="Enter a city name..." class="search-input">
+            </div>
+            <button class="location-button" title="Use my location">
+                <span class="material-symbols-rounded">my_location</span>
+            </button>
+        </div>
+
+        <!-- No result message -->
+        <div class="no-results">
+            <div class="no-result-icon">😕</div>
+            <h3 class="title">City not found!</h3>
+            <p class="message">Please enter a valid city name and try again.</p>
+        </div>
+
+        <!-- Weather + Outfit section -->
+        <div class="weather-section">
+
+            <!-- City name -->
+            <div class="city-name">
+                <span class="material-symbols-rounded">location_on</span>
+                <span class="city-label">Loading...</span>
+            </div>
+
+            <!-- Current weather -->
+            <div class="current-weather">
+                <img src="icons/clouds.svg" class="weather-icon">
+                <h2 class="temperature">--<span>°C</span></h2>
+                <p class="description">Weather description</p>
+            </div>
+
+            <!-- Outfit suggestion card -->
+            <div class="outfit-card">
+                <div class="outfit-header">
+                    <span class="material-symbols-rounded">checkroom</span>
+                    <h3>What to Wear Today</h3>
+                </div>
+                <div class="outfit-emoji" id="outfitEmoji">👕</div>
+                <p class="outfit-suggestion" id="outfitSuggestion">Fetching outfit suggestion...</p>
+                <div class="outfit-tags" id="outfitTags"></div>
+            </div>
+
+            <!-- Hourly weather forecast list -->
+            <div class="hourly-weather">
+                <p class="hourly-title">
+                    <span class="material-symbols-rounded">schedule</span>
+                    Next 24 Hours
+                </p>
+                <ul class="weather-list"></ul>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
